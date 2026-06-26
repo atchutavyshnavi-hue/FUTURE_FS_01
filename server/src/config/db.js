@@ -1,5 +1,5 @@
 import mongoose from "mongoose";
-
+import dns from "node:dns";
 let isConnected = false;
 
 export async function connectDB() {
