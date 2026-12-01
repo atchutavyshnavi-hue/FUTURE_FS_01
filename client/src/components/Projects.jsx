@@ -22,9 +22,11 @@ export default function Projects() {
               <div className="project__main">
                 <div className="project__head">
                   <h3 className="project__title">{p.title}</h3>
-                  <span className={`project__status project__status--${p.status}`}>
-                    {STATUS_LABEL[p.status]}
-                  </span>
+                  {p.status && (
+                    <span className={`project__status project__status--${p.status}`}>
+                      {STATUS_LABEL[p.status]}
+                    </span>
+                  )}
                 </div>
 
                 <p className="project__desc">{p.description}</p>

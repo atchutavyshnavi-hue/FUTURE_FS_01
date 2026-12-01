@@ -48,51 +48,87 @@ export const skills = [
     },
 ];
 
-// status: "live" | "in-progress" | "archived"
+// status (optional): "live" | "in-progress" | "archived" — omit to hide the badge
 export const projects = [
     {
         id: "proj-01",
-        title: "Future Interns — Task 1",
+        title: "SmartServe",
         year: "2026",
-        status: "live",
-        stack: ["React", "Node.js", "Express", "MongoDB"],
+        stack: ["React", "Node.js", "MongoDB", "Redis"],
         description:
-            "A full-stack personal portfolio with a working contact-form API: messages are validated on the backend, stored in MongoDB, and trigger an email notification.",
-        highlights: [
-            "Built the contact form's backend from scratch — validation, persistence, and email notification via Nodemailer.",
-            "Responsive layout tested across mobile, tablet, and desktop breakpoints.",
-        ],
-        repoUrl: "https://github.com/atchutavyshnavi-hue/FUTURE_FS_01",
+            "A food-ordering platform with separate apps for customers, restaurant owners and delivery partners, plus a multi-language interface.",
+        highlights: [],
+        repoUrl: "https://github.com/atchutavyshnavi-hue/nosql_project",
         liveUrl: "",
     },
     {
         id: "proj-02",
-        title: "Future Interns — Task 2",
+        title: "ShopZone",
         year: "2026",
-        status: "in-progress",
-        stack: ["React", "CSS"],
+        stack: ["Angular", "TypeScript", "i18n"],
         description:
-            "Replace this with the real name and description of your first Future Interns task. What did it ask for, and what did you actually ship?",
-        highlights: [
-            "Replace with a specific, honest detail about what you built or learned.",
-            "Replace with a second concrete detail — a bug you fixed, a decision you made, a tradeoff.",
-        ],
-        repoUrl: "https://github.com/yourusername/future-interns-task-1",
+            "An Angular e-commerce store with internationalisation, letting shoppers switch between English and Hindi.",
+        highlights: [],
+        repoUrl: "https://github.com/atchutavyshnavi-hue/ecommerce1-i18n",
         liveUrl: "",
     },
     {
         id: "proj-03",
-        title: "Project Name",
-        year: "2025",
-        status: "archived",
-        stack: ["JavaScript", "HTML", "CSS"],
+        title: "LiteIE++",
+        year: "2026",
+        stack: ["Python", "Deep Learning", "Image Processing"],
         description:
-            "Replace with a real small project — even a tiny one counts. A to-do app, a weather widget, a calculator. Recruiters want proof you've shipped something, not just tutorials followed.",
-        highlights: [
-            "Replace with what this project actually does.",
-            "Replace with something you'd do differently if you rebuilt it today — this shows growth.",
-        ],
-        repoUrl: "https://github.com/yourusername/project-name",
+            "A reproduction of the LiteIE low-light image enhancement paper, extended with a new method aimed at improving its results.",
+        highlights: [],
+        repoUrl: "https://github.com/atchutavyshnavi-hue?tab=repositories",
         liveUrl: "",
+    },
+    {
+        id: "proj-04",
+        title: "HomeVibes",
+        year: "2026",
+        stack: ["Angular", "CSS", "JavaScript"],
+        description:
+            "A food-learning and ingredient-ordering concept that helps users explore recipes, calculate ingredient quantities, and manage a cart.",
+        highlights: [],
+        repoUrl: "https://github.com/Atchuta-Vyshnavi/home-vibes",
+        liveUrl: "",
+    },
+    {
+        id: "proj-05",
+        title: "Vijaya Fabrics",
+        year: "2026",
+        stack: ["Web Development", "UI Design", "GitHub"],
+        description:
+            "An online clothing-store project with product categories, a customer browsing experience, and an order-status workflow.",
+        highlights: [],
+        repoUrl: "https://github.com/atchutavyshnavi-hue/Vijaya-Fabrics",
+        liveUrl: "",
+    },
+    {
+        id: "proj-06",
+        title: "SAQMAPS Navigation Shoes",
+        year: "2026",
+        stack: ["Arduino", "Sensors", "Embedded Systems"],
+        description:
+            "A navigation-shoe concept using sensors and alerts to help detect nearby obstacles and environmental conditions.",
+        highlights: [],
+        repoUrl: "https://github.com/atchutavyshnavi-hue?tab=repositories",
+        liveUrl: "",
+    },
+    {
+        id: "proj-07",
+        title: "Full-Stack Portfolio (Future Interns — Task 1)",
+        year: "2026",
+        status: "live",
+        stack: ["React", "Node.js", "Express", "MongoDB"],
+        description:
+            "This portfolio: a full-stack site with a working contact-form API. Messages are validated on the backend, stored in MongoDB, and trigger an email notification.",
+        highlights: [
+            "Built the contact form's backend from scratch — validation, persistence, rate limiting, and email notification via Nodemailer.",
+            "Responsive layout tested across mobile, tablet, and desktop breakpoints.",
+        ],
+        repoUrl: "https://github.com/atchutavyshnavi-hue/FUTURE_FS_01",
+        liveUrl: "https://future-fs-01-umber-ten.vercel.app",
     },
 ];
