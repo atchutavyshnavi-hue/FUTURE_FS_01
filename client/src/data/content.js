@@ -51,6 +51,21 @@ export const skills = [
 // status (optional): "live" | "in-progress" | "archived" — omit to hide the badge
 export const projects = [
     {
+        id: "proj-ai",
+        title: "AI Code Review & Security Analysis Agent",
+        year: "2026",
+        status: "in-progress",
+        stack: ["Python", "FastAPI", "RAG", "ChromaDB", "JavaScript"],
+        description:
+            "A multi-agent code review system: users submit code, and separate security, quality and remediation agents, coordinated by an orchestrator, analyse it and suggest fixes grounded in a searchable knowledge base.",
+        highlights: [
+            "Built a FastAPI backend with a code-submission module (language detection, validation, compile check) and Java parsing via javalang.",
+            "Added a retrieval pipeline (chunking, sentence-transformer embeddings, ChromaDB) so reviews can draw on a knowledge base, with an evaluation script and pytest tests.",
+        ],
+        repoUrl: "https://github.com/atchutavyshnavi-hue/AI-Code-Review-Security-Analysis-Agent",
+        liveUrl: "",
+    },
+    {
         id: "proj-01",
         title: "SmartServe",
         year: "2026",
@@ -59,7 +74,7 @@ export const projects = [
             "A food-ordering platform with separate apps for customers, restaurant owners and delivery partners, plus a multi-language interface.",
         highlights: [],
         repoUrl: "https://github.com/atchutavyshnavi-hue/nosql_project",
-        liveUrl: "",
+        liveUrl: "https://nosql-project-seven.vercel.app/",
     },
     {
         id: "proj-02",
@@ -80,13 +95,13 @@ export const projects = [
         description:
             "A reproduction of the LiteIE low-light image enhancement paper, extended with a new method aimed at improving its results.",
         highlights: [],
-        repoUrl: "https://github.com/atchutavyshnavi-hue?tab=repositories",
+       // repoUrl: "https://github.com/atchutavyshnavi-hue?tab=repositories",
         liveUrl: "",
     },
     {
         id: "proj-04",
         title: "HomeVibes",
-        year: "2026",
+        year: "2025",
         stack: ["Angular", "CSS", "JavaScript"],
         description:
             "A food-learning and ingredient-ordering concept that helps users explore recipes, calculate ingredient quantities, and manage a cart.",
@@ -103,23 +118,23 @@ export const projects = [
             "An online clothing-store project with product categories, a customer browsing experience, and an order-status workflow.",
         highlights: [],
         repoUrl: "https://github.com/atchutavyshnavi-hue/Vijaya-Fabrics",
-        liveUrl: "",
+        liveUrl: "https://vijaya-fabrics.onrender.com/",
     },
     {
         id: "proj-06",
         title: "SAQMAPS Navigation Shoes",
-        year: "2026",
+        year: "2025",
         stack: ["Arduino", "Sensors", "Embedded Systems"],
         description:
             "A navigation-shoe concept using sensors and alerts to help detect nearby obstacles and environmental conditions.",
         highlights: [],
-        repoUrl: "https://github.com/atchutavyshnavi-hue?tab=repositories",
+       // repoUrl: "https://github.com/atchutavyshnavi-hue?tab=repositories",
         liveUrl: "",
     },
     {
         id: "proj-07",
-        title: "Full-Stack Portfolio (Future Interns — Task 1)",
-        year: "2026",
+        title: "Full-Stack Portfolio",
+        year: "2025",
         status: "live",
         stack: ["React", "Node.js", "Express", "MongoDB"],
         description:
@@ -129,6 +144,6 @@ export const projects = [
             "Responsive layout tested across mobile, tablet, and desktop breakpoints.",
         ],
         repoUrl: "https://github.com/atchutavyshnavi-hue/FUTURE_FS_01",
-        liveUrl: "https://future-fs-01-umber-ten.vercel.app",
+        liveUrl: "https://atchuta-vyshnavi.vercel.app/",
     },
 ];
